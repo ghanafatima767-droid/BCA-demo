@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "bc42nSIyT1OxZA40H-uoY"
+uri = "file://artifacts/bca-website/src/assets/hero-bg.png"
+type = "image"
+title = "modern english classroom students learning"
+
+[[generated]]
+id = "ugwIC_Q5QlfeBkJulTW5t"
+uri = "file://artifacts/bca-website/src/assets/spoken-english.png"
+type = "image"
+title = "students practicing english speaking"
+
+[[generated]]
+id = "Q_kEhXk0wdF2l3W8hD7nP"
+uri = "file://artifacts/bca-website/src/assets/gallery-1.png"
+type = "image"
+title = "modern english classroom practice"
+
+[[generated]]
+id = "Mg_9RAUNA5zpeVecD-LNn"
+uri = "file://artifacts/bca-website/src/assets/gallery-2.png"
+type = "image"
+title = "group english speaking practice"
+
+[[generated]]
+id = "rBgaDY5tNwfUfqQHwruJJ"
+uri = "file://artifacts/bca-website/src/assets/gallery-3.png"
+type = "image"
+title = "motivated studying students center"
+
+[[generated]]
+id = "Ja9Jjabm_sX3MxONrrgsI"
+uri = "file://artifacts/bca-website/src/assets/gallery-4.png"
+type = "image"
+title = "teacher coaching bright classroom"
+
+[[generated]]
+id = "wO4wZd0Mzm0qNhI_vWHTy"
+uri = "file://artifacts/bca-website/src/assets/gallery-5.png"
+type = "image"
+title = "students celebrating achievement academy"
+
+[[generated]]
+id = "g7fh2rsC-mcvVK7SP51Th"
+uri = "file://artifacts/bca-website/src/assets/gallery-6.png"
+type = "image"
+title = "modern academy interior environment"
